@@ -19,6 +19,7 @@ Objectif synthetiser les cour de MyCatalyse pour me rapeler et me motiver a les 
       - [Marché ouvert](#Marche-ouvert)
       - [Marché caché](#Marche-cache)
     - [IB5. Développer sa visibilité](#IB-Developper-sa-visibilite)
+      - [IB5a. Profil de compétences France Travail](IB5a-Profil-de-compétences-France-Travail)
     - [IB6. Suivre ses candidatures](#IB6-Suivre-ses-candidatures)
 
 ## I. Introduction
@@ -142,12 +143,24 @@ De plus, l'employeur peut être plus à l'étude de votre candidature car vous v
 
 Cela implique qu'il vous faut réaliser une veille active sur votre environnement professionnel, identifier les entreprises qui vous intéressent, celles qui sont susceptibles de recruter et suivre leur actualité.
 
-#### IA5. Développer sa visibilité
-
-Une personne en recherche d'emploi doit se rendre visible des recruteurs.
+#### IB5. Développer sa visibilité
 
 Cette visibilité se travaille.
 Elle passe avant tout par l'identification et le développement de votre réseau personnel et professionnel.
+
+##### IB5a. Profil de compétences France Travail
+
+Le recruteur balaye en moyenne votre CV en 30 secondes (Titre accroche rubriques indispensables, respect de la chronologie).
+Le CV parfait est complet et doit renseigner le plus fidèlement possible le recruteur sur votre compatibilité avec l'emploi visé.
+La lecture achevée, votre interlocuteur ne doit plus avoir de grandes questions sur votre parcours.
+En revanche, sa curiosité doit être attisée.
+
+Chaque mois, 260 000 recruteurs consultent le site France Travail pour rechercher des candidats dans la banque de profils.
+Au-delà d'un simple CV, votre profil de compétences vous permet de valoriser l'ensemble de vos compétences (savoir-faire, savoirs et savoir-être) auprès des recruteurs et de mettre en avant vos atouts.
+
+Illustrez vos compétences avec des documents adaptés : photos, liens vers des vidéos ou sites internet, attestations de formations, diplômes, lettres de recommandation, CV… Rattachez-les aux expériences et formations de votre Parcours afin de les rendre concrètes pour les recruteurs.
+Enrichissez votre profil dès que vous développez de nouvelles compétences.
+Pensez à le mettre à jour régulièrement : les recruteurs recherchent des profils mis à jour récemment.
 
 Elle passe aussi par la mise en ligne de votre CV sur différents jobboards,
 la création d'un profil sur les réseaux sociaux et la participation à des évènements emploi.
@@ -160,7 +173,6 @@ Le tableau de suivi permet de regrouper toutes les offres d'emploi auxquelles vo
 Le plus important, c'est de l'actualiser régulièrement pour avoir une vue sur l'ensemble de vos candidatures.
 
 Mon Planning Hebdomadaire:
-
 - Lundi: Exemple: Rechercher de nouvelles offres d'emploi – Adapter mon CV et ma lettre de motivation
 - Mardi: Exemple: Envoyer des candidatures – réseauter sur Linkedin
 - Mercredi: Exemple: Suivre les candidatures envoyées – Rechercher des évènements de réseautage – participer aux clubs emploi
