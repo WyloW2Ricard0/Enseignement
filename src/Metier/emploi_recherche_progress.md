@@ -2,26 +2,6 @@
 
 Objectif synthetiser les cour de MyCatalyse pour me rapeler et me motiver a les lire
 
-- [I. Introduction](#I-Introduction)
-  - [IA. Réaliser son bilan professionnel](#IA-Réaliser-son-bilan-professionnel)
-    - [IA1. Une compétence est composée de 3 dimensions](IA1-Une-compétence-est-composée-de-3-dimensions)
-      - [Le savoir](Le-savoir)
-      - [Le savoir-faire](Le-savoir-faire)
-      - [Le savoir-être](Le-savoir-être)
-    - [IA2. Créer son portefeuille de compétences](IA2-Créer-son-portefeuille-de-compétences)
-      - [Transversale](Transversale)
-      - [Transférable](Transférable)
-  - [IB. Les étapes d'une recherche d'emploi efficace](#IB-Les-etapes-d-une-recherche-d-emploi-efficace)
-    - [IB1. Etre au clair avec soi même](#IB1-Etre-au-clair-avec-soi-même)
-    - [IB2. Se fixer des objectifs](#IB2-Se-fixer-des-objectifs)
-    - [IB3. Construire des outils percutents](#IB3-Construire-des-outils-percutents)
-    - [IB4. Identifier les entreprises qui recrutent](IA4-Identifier-les-entreprises-qui-recrutent)
-      - [Marché ouvert](#Marche-ouvert)
-      - [Marché caché](#Marche-cache)
-    - [IB5. Développer sa visibilité](#IB-Developper-sa-visibilite)
-      - [IB5a. Profil de compétences France Travail](IB5a-Profil-de-compétences-France-Travail)
-    - [IB6. Suivre ses candidatures](#IB6-Suivre-ses-candidatures)
-
 ## I. Introduction
 
 ### IA. Réaliser son bilan professionnel
