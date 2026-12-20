@@ -22,11 +22,15 @@ changelog:
 ---
 # Conception du Pitch
 
-Ce tutoriel concerne tout personne qui veut se présenter correctement (qu'il soit en recherche d'emploi ou non), 
+Ce tutoriel concerne tout personne qui veut se présenter correctement et convaincre (qu'il soit en recherche d'emploi ou non), 
 en 5 minute a l'orale avec ou sans support.
 
 Commencer a préparer votre pitch a partir du moment ou l'idée a émerger pour commencer a confronter votre idée au public.
 Il vous suivra et grandira avec le projet.
+
+Votre présentation doit être lisible, précise, claire et aérée.
+N'hésitez pas à utiliser différents médias comme la vidéo, le son, la photo, l'infographie, l'animation, etc. pour rompre vos prejuger de votre presentation.
+Vous n'êtes pas pour autant dispensé d'écrire et de donner des chiffres.
 
 - A. Compétences (2min/260mots) : *Vous devez assoir votre légitimité en insistant sur l’adéquation Homme/Projet*
   - A1. Dites bonjour : *On n’a qu’une seule chance de faire une première bonne impression*​
@@ -46,4 +50,7 @@ Il vous suivra et grandira avec le projet.
   - D2. Charge ; catégorie
   - D3. Plan : *risque calculé dans le projet*
 
-Supprimer par le bas les parti lettre en fonction du temps disponible
+Supprimer par le bas les parti lettrer en fonction du temps disponible
+
+Il est fortement recommander de favoriser les présentations courtes.
+En effet une discussion rapide sur son projet avec un décideur dans un ascenseur ne se fait pas de la même manière qu’une présentation de 15 minutes face à un public de financeurs potentiels.
