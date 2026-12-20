@@ -1,17 +1,33 @@
 ---
+# Variable
+showMiniToc: true
+effectiveDate: false
+image: ""
 
+# Content pour faciliter la recherche
+title: Accroche Pitch
+intro: Tout pour créer une accroche percutante pour votre pitch
+type: tutoriel
+topics:
+  - Présentation
+  - Oral
+
+# Information
+author: RICHARD Wilfried
+featuredLinks:
+  - prev: src/Metier/recherche_progress.md
+  - ofi:
+changelog:
+  - 2026-12-20-13 : Création du fichier
+  - 2026-12-20-14 : renommer pour préparer le tutoriel de construction
 ---
-# Atelier Pitch
-
-Créer une accroche percutante pour votre pitch
-
-## A. Présentation des techniques d'accroche (20 minutes)
+# A. Présentation des techniques d'accroche
 
 Pour cela il faut utiliser des procédés stylistiques pour accroches percutantes
 
-### A1. Question ciblée
+## A1. Question ciblée
 
-#### A1i. Question rhétorique
+### A1i. Question rhétorique
 
 > Attention :
 > le prenez pas pour un ignorent
@@ -26,13 +42,13 @@ tâches principales chaque jour ?"*
 Le Problemme avec la retorique est que vous ete aussi donné la reponce,
 la personne va juste donner sa langue au chat !
 
-#### A1ii. Sa problematique
+### A1ii. Sa problematique
 
 Montrer que vous comprenez ses besoin.
 
 > Exemples : *"Combien d'entre vous éprouvent des difficultés à coordonne leurs équipes ?"*
 
-#### A1iii. Mise en garde
+### A1iii. Mise en garde
 
 Sous forme de bien veillence.
 
@@ -50,9 +66,9 @@ Sous forme de bien veillence.
 >
 > *"On vous dit que pour vous lancer, il vous faut un [élément]. C'est tellement faux. »*
 
-### A2. Anecdote
+## A2. Anecdote
 
-#### A2i. Témoignages client
+### A2i. Témoignages client
 
 Jusqu'à preuve du contraire présumer honnête.
 
@@ -64,7 +80,7 @@ Jusqu'à preuve du contraire présumer honnête.
 > 
 > *"Isabelle, chef de projet, perdait 2 heures par jour à coordonner son équipe. Aujourd'hui, grâce à notre solution…"*
 
-#### A2ii. Votre témoignage
+### A2ii. Votre témoignage
 
 La votre aussi est importante !
 
@@ -98,7 +114,7 @@ Montrer que vous savez partager l'information
 > Exemple :
 > *"Demain, je vais envoyer à [nombre] personnes le processus en [nombre] étapes que j'ai suivi pour [objectif] en [durée] :"*
 
-#### A2iii. Lister
+### A2iii. Lister
 
 Méthode barbare mais simple a utiliser.
 
@@ -109,7 +125,7 @@ tour)"*
 > 
 > *"Mes [nombre] meilleures décisions de ces dernières années :"*
 
-### A3. Statistique surprenante
+## A3. Statistique surprenante
 
 > Exemple :
 > 
@@ -132,12 +148,3 @@ ou de manier subjectif par l'humour ou la provocation
 > *"Entrepreneur : "[excuse fréquente] ?" La réalité : [présenter la réalité]."*
 >
 > *"[Nombre] habitudes étranges qui me permettent de [objectif] :"*
-
-## B. Analyse d'exemples d'accroches (25 minutes)
-
-- Partage d'exemples d’accroches (au hasard…) 
-- Discussion en groupe via le chat ou à l'oral sur les forces et faiblesses de chaque exemple
-- Sondage rapide pour identifier les techniques préférées des participan
-- Vidéo courte
-
-3. Identification du contexte et du public cible (15 minutes)
