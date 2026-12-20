@@ -25,6 +25,9 @@ changelog:
 Ce tutoriel concerne tout personne qui veut se présenter correctement (qu'il soit en recherche d'emploi ou non), 
 en 5 minute a l'orale avec ou sans support.
 
+Commencer a préparer votre pitch a partir du moment ou l'idée a émerger pour commencer a confronter votre idée au public.
+Il vous suivra et grandira avec le projet.
+
 - A. Compétences (2min/260mots) : *Vous devez assoir votre légitimité en insistant sur l’adéquation Homme/Projet*
   - A1. Dites bonjour : *On n’a qu’une seule chance de faire une première bonne impression*​
   - A2. vous avez su mobiliser autour de vous des ressources de qualité
