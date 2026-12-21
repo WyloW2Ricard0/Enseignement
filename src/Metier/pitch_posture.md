@@ -29,19 +29,20 @@ changelog:
 Capacité à user de la démonstration, de la raison et de l’argumentation pour convaincre votre auditoire.
 
 Votre présentation doit être lisible, précise, claire et aérée.
-
 - S'ADAPTER : Evitez donc le jargon technique et théorique et les abréviations. 
 - ÊTRE CLAIR : Ne vous perdez pas dans les détails, focalisez-vous sur ce qui fait sens pour votre interlocuteur.. 
 
 ## B. Ethos (Posture d’observateur)
 
 Capacité à légitimer votre présence, rassurer par votre expertise et votre savoir-faire, être crédible.
+
 Comment faites-vous pour que votre auditoire perçoive votre « autorité » sur le sujet et/ou sur le projet ?
 Comment enfilez-vous votre « blouse blanche » dès les premiers mots de votre soutenance ?
 
 ## C. Pathos (Posture d’acteur)
 
 Capacité à faire preuve d’humour, à surprendre, à jouer sur le registre de l’émotion et des sentiments.
+
 Il s’agit donc de travailler votre capacité à persuader et convaincre le cerveau droit de votre auditoire :
 sachez user du storytelling pour mettre en scène votre persona.
 
@@ -101,10 +102,12 @@ Avoir le trac est normal, c'est ce qui vous permet de vous dépasser !
 
 ### D2. Capter l'attention
 
-Avant de prendre la parole, tenez-vous debout, 
-regardez vos interlocuteurs individuellement et marquez un court silence.
+Avant de prendre la parole, 
+- tenez-vous droit, 
+- regardez vos interlocuteurs individuellement et marquez un court silence.
+- joindre l’écoute et l’observation : Vous devezfaire attention aux signes d’impatience, d’incompréhension
+
 Vous serez assuré d'obtenir toute l'attention requise pour la présentation de votre projet.
-A cela, vous devez joindre l’écoute et l’observation. 
 
 ### D3. Posture
 
@@ -124,15 +127,18 @@ Si vous êtes DEBOUT
 
 ### D4. Expretion
 
-Une seule règle, attaquer vos phrases avec assurance. 
-Il faut éviter de diminuer l'intensité de votre voix à mesure que vous prononcez une phrase. 
+**Une seule règle, attaquer vos phrases avec assurance.**
+
+Il faut éviter de diminuer l'intensité de votre voix à mesure que vous prononcez une phrase.
+
 Entraînez-vous à projeter votre voix, sans crier,
 dans l'hypothèse où vos interlocuteurs seraient nombreux et dispersés dans une grande salle.
 Bien entendu, n'oubliez pas d'articuler.
-​
+
 Une bonne expression orale n'est possible que si vous connaissez votre projet sur le bout des doigts !​
 
 Votre attitude et votre personnalité feront également la différence. 
 Soyez dynamique, souriant, à l'écoute, et ne vous laissez pas déstabiliser. 
 Évitez également de camper sur vos positions et soyez ouvert aux échanges et aux critiques.​
-​N'oubliez pas : la passion, l'enthousiasme et la motivation sont contagieux !
+​
+> N'oubliez pas : la passion, l'enthousiasme et la motivation sont contagieux !
