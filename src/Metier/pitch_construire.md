@@ -41,11 +41,11 @@ Vous n'êtes pas pour autant dispensé d'écrire et de donner des chiffres.
 - B. PROBLÈME (5min, Pathos) : *Il existe un marché pour votre offre.*
   - B1. Persona ou problème type observer
   - B2. Présenter l'environnement : *Vous maitrisez votre sujet !​*
-  - B3. Différenciation de vos concurrent : *elle est la plus proche ​des besoins de vos clients potentiels.​*
+  - B3. Perspective de développement
 - C. SOLUTION (5min, Logos) : *dévoilez votre recette de fabrication et vos ingrédients secrets*
   - C1. Processus que vous utiliser : *mettez en avant les partenaires*
   - C2. Stratégie & communication : *vous êtes organiser*
-  - C3. Perspective de développement
+  - C3. Différenciation de vos concurrent : *elle est la plus proche ​des besoins de vos clients potentiels.​*
 - D. BÉNÉFICES (5min, Logos) : *Souvenez-vous pourquoi vous pitchez*
   - D1. Produit ; saisonnalité
   - D2. Charge ; catégorie
