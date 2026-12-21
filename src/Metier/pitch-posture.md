@@ -100,6 +100,12 @@ Gérer le trac PENDANT la présentation
 
 Avoir le trac est normal, c'est ce qui vous permet de vous dépasser !
 
+Les recruteurs subissent un certain stress. 
+Ils doivent prendre un risque en choisissant un candidat
+qui représente un investissement en termes financier,
+mais aussi en termes d’image pour ceux qui recrutent.
+L’enjeu est donc important pour eux.
+
 ### D2. Capter l'attention
 
 Avant de prendre la parole, 
