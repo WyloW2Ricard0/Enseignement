@@ -35,9 +35,9 @@ Vous n'êtes pas pour autant dispensé d'écrire et de donner des chiffres.
 
 - A. PERSONA (2min/260mots, Ethos) : *Vous devez assoir votre légitimité en insistant sur l’adéquation Homme/Projet*
   - A1. Dites bonjour : *On n’a qu’une seule chance de faire une première bonne impression*​
-  - A2. vous avez su mobiliser autour de vous des ressources de qualité (competance)
-  - A3. Mettez en valeur ​la complémentarité des compétences, que cela soit de votre parcours ou votre équipe​
-  - A4. Annoncez votre projet en une phrase.
+  - A2. vous avez su mobiliser autour de vous des ressources de qualité (compétence, formation, experience)
+  - A3. Mettez en valeur ​la complémentarité des compétences (réalisation, résultat)
+  - A4. Annoncez votre projet en une phrase (objectif).
 - B. PROBLÈME (5min, Pathos) : *Il existe un marché pour votre offre.*
   - B1. Persona ou problème type observer
   - B2. Présenter l'environnement : *Vous maitrisez votre sujet !​*
@@ -60,23 +60,7 @@ Pour faire passer votre message, il est impératif de rédiger un script.
 
 Trois mots d'ordre : précision, concision et clarté dans des phrase courte
 
-> EXEMPLE :
-> 
-> Je m’appelle Gaston Dubois, porteur du projet « Envies d’ailleurs »
->
-> Permettez-moi de vous raconter l’histoire de ma cousine Nina partie en vacances avec un groupe de 6 amis.
->
-> Il leurs a été très difficile durant ce séjour de s’entendre sur les activités à faire en fonction des appétences de chacun.
->
-> J’ai donc questionné mon entourage pour vérifier que l’expérience vécue par Nina n’était pas un cas isolé.
->
-> J’en ai aussi profité pour observer les tendances de consommation sur le marché du voyage et du tourisme
->
-> Résultat, les applications de voyages analysées ne prenaient pas en compte ce type de configuration
->
-> Par conséquent, j’ai décidé de travailler sur le développement d’une application qui prendra en compte les envies de découvertes de chacun.
->
-> Je suis aujourd’hui devant vous pour candidater à votre nouveau programme d’accompagnement qui me permettra de concrétiser ce projet qui me tient à cœur
+> EXEMPLE : 
 
 ## B. L'après pitch
 
