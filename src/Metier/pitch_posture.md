@@ -88,7 +88,7 @@ Gérer le trac AVANT la présentation
 - Dédramatisez, personne n'est parfait.​
 - Relaxez-vous par des exercices d'assouplissement et respirez profondément avec le ventre, comme lorsque vous dormez.​
 - Répartissez-vous la prise de parole avec les personnes de votre équipe.
-​
+
 Gérer le trac PENDANT la présentation 
 - Respirez lentement, ne vous hâtez pas et tenez-vous droit.
 - Ne vous excusez-pas à la moindre petite erreur.
