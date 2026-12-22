@@ -33,25 +33,25 @@ Il vous suivra et grandira avec le projet.
 N'hésitez pas à utiliser différents médias comme la vidéo, le son, la photo, l'infographie, l'animation, etc. pour rompre vos prejuger de votre presentation.
 Vous n'êtes pas pour autant dispensé d'écrire et de donner des chiffres.
 
-- A. PERSONA (2min/260mots, Ethos) : *Vous devez assoir votre légitimité en insistant sur l’adéquation Homme/Projet*
-  - A1. Dites bonjour : *On n’a qu’une seule chance de faire une première bonne impression*​
-  - A2. vous avez su mobiliser autour de vous des ressources de qualité (compétence, formation, experience)
-  - A3. Mettez en valeur ​la complémentarité des compétences (réalisation, résultat)
-  - A4. Annoncez votre projet en une phrase (objectif).
-- B. PROBLÈME (5min, Pathos) : *Il existe un marché pour votre offre.*
-  - B1. Persona ou problème type observer
-  - B2. Présenter l'environnement : *Vous maitrisez votre sujet !​*
-  - B3. Perspective de développement
-- C. SOLUTION (5min, Logos) : *dévoilez votre recette de fabrication et vos ingrédients secrets*
-  - C1. Processus que vous utiliser : *mettez en avant les partenaires*
-  - C2. Stratégie & communication : *vous êtes organiser*
-  - C3. Différenciation de vos concurrent : *elle est la plus proche ​des besoins de vos clients potentiels.​*
-- D. BÉNÉFICES (5min, Logos) : *Souvenez-vous pourquoi vous pitchez*
-  - D1. Produit ; saisonnalité
-  - D2. Charge ; catégorie
-  - D3. Plan : *risque calculé dans le projet*
+- 10. PERSONA (2min/260mots, Ethos) : *Vous devez assoir votre légitimité en insistant sur l’adéquation Homme/Projet*
+  - 11. Dites bonjour : *On n’a qu’une seule chance de faire une première bonne impression*​
+  - 12. vous avez su mobiliser autour de vous des ressources de qualité (compétence, formation, experience)
+  - 13. Mettez en valeur ​la complémentarité des compétences (réalisation, résultat)
+  - 14. Annoncez votre projet en une phrase (objectif).
+- 20. PROBLÈME (5min, Pathos) : *Il existe un marché pour votre offre.*
+  - 21. Persona ou problème type observer
+  - 22. Présenter l'environnement : *Vous maitrisez votre sujet !​*
+  - 23. Perspective de développement
+- 30. SOLUTION (5min, Logos) : *dévoilez votre recette de fabrication et vos ingrédients secrets*
+  - 31. Processus que vous utiliser : *mettez en avant les partenaires*
+  - 32. Stratégie & communication : *vous êtes organiser*
+  - 33. Différenciation de vos concurrent : *elle est la plus proche ​des besoins de vos clients potentiels.​*
+- 40. BÉNÉFICES (5min, Logos) : *Souvenez-vous pourquoi vous pitchez*
+  - 41. Produit ; saisonnalité
+  - 42. Charge ; catégorie
+  - 43. Plan : *risque calculé dans le projet*
 
-Supprimer par le bas les partie lettrer en fonction du temps disponible
+Supprimer par le bas les partie en fonction du temps disponible
 Il est fortement recommander de favoriser les présentations courtes.
 En effet une discussion rapide sur son projet avec un décideur dans un ascenseur ne se fait pas de la même manière qu’une présentation de 15 minutes face à un public de financeurs potentiels.
 
