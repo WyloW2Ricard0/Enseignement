@@ -1,0 +1,251 @@
+---
+# Variable
+showMiniToc: true
+effectiveDate: false
+image: ""
+
+# Content pour faciliter la recherche
+title: "Modèle intégré d'évaluation et de planification des tâches"
+intro: "Formalisation multidimensionnelle du gain attendu, de l'efficience, de l'essentialité et de l'urgence, puis planification sous contrainte de capacité."
+type: reflexion
+topics:
+  - productivité
+
+# Information
+author: RICHARD Wilfried
+featuredLinks:
+  - aval:
+  - amont:
+  - ofi: 
+changelog:
+  - 2026-12-27 : Création du fichier d'un projet 2025
+---
+# 🧭 A. Modèle intégré de priorisation
+
+**Objectif :** unifier plusieurs méthodes de gestion des tâches dans un référentiel quantifiable,
+tout en distinguant **évaluation**, **décision**, **ordonnancement** et **exécution**.
+
+**Principe :** un score permet de comparer des tâches selon des hypothèses explicites ; 
+il ne détermine pas, à lui seul, leur ordre d'exécution. 
+Les dépendances, obligations et contraintes contextuelles restent déterminantes.
+
+## A1. 🎯 Sélection et capacité quotidienne
+
+### A1a. Pareto : concentration des effets
+
+Le principe de Pareto suggère qu'une part minoritaire des causes peut produire une part majoritaire des effets (heuristique 80/20).
+Il motive la recherche des tâches à forte contribution.
+
+### A1b. Ivy Lee : concentration sur les priorités
+
+La méthode d'Ivy Lee consiste à sélectionner des tâches quotidiennes d'un plus grand nombre.
+
+La méthode constitue une **discipline de sélection** les tache en deux liste ;
+5 a faire aujourd'hui le reste plus tard.
+
+Elle fix un chiffre peut importe le nombre de tache,
+contrairement au principe de Pareto.
+
+### A1c. Règle 1-3-5 : faisabilité de la charge
+
+Les 5 taches peuve etre trop longue a réaliser dans la journé,
+adapter la sélection à la capacité réelle de la journée :
+- **1** tâche volumineuse ;
+- **3** tâches intermédiaires ;
+- **5** tâches courtes.
+
+⚠️ Il s'agit d'un **gabarit ajustable**.
+
+### A1c. 🐸 Mangez la grenouille
+
+Commencer, lorsque le contexte le permet, par une tâche difficile ou importante, 
+tout ce qui suit semble plus facile.
+
+## A2. 📐 Évaluation multidimensionnelle
+
+Une tâche est **importante** lorsque quand celle-ci contribue à la réalisation de vos objectifs à court, moyen ou long terme. 
+Plus une tâche vous permet d’avancer rapidement vers vos objectifs, plus elle est importante.
+
+La sélection quotidienne nécessite alors une caractérisation préalable des tâches selon des critères distincts.
+
+### A2a. PICK : gain et effort
+
+"Toute action entraine une réaction" ; on s'attend à ce que cette reaction soit un gain potentiel
+- on ne fait pas d'action qui nou desserve -
+On peut y definire une échelle de 1 a 4.
+
+Dans un contexte de ressources limitées, 
+l'efficience renseigne sur la capacité d'une tâche à contribuer aux objectifs
+sans compromettre les autres possibilités d'action.
+Il est donc necessaire d'ajouter la dimension de l'effort pour pouvoir les sélectionner.
+
+En représentant les idées en fonction de leur gain et de leur effort, 
+le graphique PICK précise clairement : 
+```mermaid
+quadrantChart
+    x-axis "Effort fort" --> "Effort faible"
+    y-axis "Gain faible" --> "Gain fort"
+    quadrant-1 "2. Implement : 
+    faire maintenant"
+    quadrant-2 "1. Challenge : 
+    difficiles mais le vaut bien"
+    quadrant-3 "4. Réexaminer :
+    ne valent pas l’effort requis" 
+    quadrant-4 "3. Possible :
+    idées a prendre en compte"
+```
+
+### A2b. ⚖️ RICE : gain attendu et efficience
+
+PICK identifie les deux dimensions à comparer, mais ne précise pas leur calcul. 
+RICE en propose une formalisation quantitative, 
+fondée sur l'estimation du gain attendu et sa pondération par l'effort.
+
+$$RICE = Reach * Intensité * Confidence / Effort$$
+- Reach (portée) : Étendue des éléments concernés par le résultat de la tâche.
+- Intensité (impact) : Ampleur du changement attendu si la tâche est accomplie.
+- Confidence (confiance) : fiabilité des estimations.
+- Effort (effort) : Quantité positive de ressources mobilisées, selon une unité commune.
+
+⚠️ Il faut ensuite fixer des échelles comparables.
+Par exemple, Reach ne doit pas favoriser systématiquement concernant 100 personnes
+au détriment d'une tâche personnelle essentielle.
+
+> Démonstration du Gain :
+> 
+> Le gain total est la somme des bénéfices individuels ;$G=\sum_{i=1}^{n}g_i$
+>
+> Si éléments sont concernés (R) bénéficie de la même intensité moyenne (I) ; $G=R*I$
+>
+> Le gain potentiel n'est pas nécessairement réalisé ; $E[G]=P(succes)*G(succes)+P(echec)×G(echec)$
+>
+> En supposant que : 
+> - La probabilité de succès est C.
+> - Un échec ne produit aucun gain (ni aucune perte).
+> Alors : $E[G]=R×I×C$
+> 
+> Ainsi RICE est bien l'efficience de la tache ; $$
+
+Pour obtenir un indice de gain normalisé entre 1 et 4 ; 1 représente la meilleure catégorie,
+les trois variables Reach, Intensité et Confidence sont chacune bornées sur cette même échelle.
+Leur agrégation par moyenne géométrique permet de conserver ces bornes :
+$$G = sqrt[3]{Reach * Impact * Confidence}$$
+Cette normalisation garantit une évaluation homogène et monotone du gain attendu, facilitant la comparaison des tâches. 
+Elle conserve la monotonie avec le RICE.
+
+### A2c. ⏱️ Eisenhower : efficience et urgence
+
+Le score RICE permet de quantifier l'efficience d'une tâche, mais ne tient pas compte de sa sensibilité temporelle.
+
+On definit une tâche est urgente quand celle-ci doit être traitée le plus **rapidement** possible,
+tout report de la tâche entraîne une conséquence négative.
+
+Pour définir le degré d'urgence, quatre niveaux sont établis à partir du délai résiduel,
+calculé en soustrayant la durée estimée d'exécution du temps restant avant l'échéance.
+1. Critique : cette semaine (J<5)
+2. Majeur : dans quelques semaines (5<=J<30)
+3. Mineur : dans quelques mois (30<=J<120)
+4. Insuffisant : dans quelques trimestre (120<=J)
+
+ℹ️ Une échéance dépassée donne `J < 0`, relève de la classe 1,
+remotera tout en haut.
+Pour une tache sans echeance, releve de la classe 4
+
+La méthode de normalisation bornée, 
+précédemment appliquée au gain attendu, 
+peut également être étendue au score RICE 
+par l'intégration de l'effort inversé et borner entre 1 a 4.
+
+$$RICE' = sqrt[4]{Reach * Impact * Confidence * Effort}$$
+
+```mermaid
+quadrantChart
+    x-axis "Urgent fort" --> "Urgent faible"
+    y-axis "RICE' faible" --> "RICE' fort"
+    quadrant-1 "2. Planifier"
+    quadrant-2 "1. Immédiat"
+    quadrant-3 "3. Déléguer"
+    quadrant-4 "4. Réévaluer"
+```
+
+### A2d. 📋 Kanban : état d'exécution
+
+Pour compléter cette évaluation par une dimension opérationnelle,
+Kanban décrit le **flux opérationnel**,
+en distinguant les différentes étapes du cycle de vie d’une tâche :
+
+1. **Bloqué** : un prérequis empêche l'exécution.
+2. **À faire** : la tâche est réalisable, mais non commencée.
+3. **En cours** : l'exécution a débuté.
+4. **À vérifier** : le livrable est produit, mais son acceptation reste à confirmer.
+5. **Fait** : les critères de réalisation sont satisfaits.
+6. **Abandonné** : l'exécution a été explicitement interrompue ou annulée.
+
+⚠️ Les états **Fait** et **Abandonné** conservent la traçabilité des décisions ;
+On reste avec un max a 4.
+
+ ### A2e. 🏗️ MoSCoW : ordonnancement des exigences du projet
+
+MoSCoW permet une **hiérarchie d'engagements**** d'un projet
+selon leur criticité fonctionnelle et leur contribution au périmètre de livraison.
+
+1. **Must have** : exigences indispensables à la validité du livrable.
+2. **Should have** : exigences importantes, mais différables sans compromettre la viabilité du projet.
+3. **Could have** : améliorations facultatives, intégrables selon les ressources disponibles.
+4. **Won't have** : exigences explicitement exclues du périmètre de livraison considéré.
+
+ℹ️ Ces scores constituent des conventions de modélisation, 
+pas des mesures scientifiquement démontrées.
+
+### A2f. 📊 Indice d'importance
+
+Maintenant que les différentes dimensions d'évaluation sont formalisées,
+leur agrégation permet de construire un **indice composite** d'importance.
+
+<!-- $$Importance = sqrt[7]{Reach * Impact * Confidence * Effort * Urgent * Kanban * MoSCoW}$$ -->
+$$Importance = sqrt[4]{PICK * Eisenhower * Kanban * MoSCoW}$$
+
+ℹ️ PICK et Eisenhower peuvent intégrer plusieurs fois les mêmes variables. 
+L'égalité de pondération entre les quatre méthodes ne signifie pas une égalité de pondération entre les critères élémentaires.
+
+⚠️ Elle nécessite encore une validation empirique
+confrontant les scores calculés à des résultats observables indépendants.
+
+❌ Cette approche présente toutefois une contrainte opérationnelle :
+elle nécessite de renseigner au 4 a 7 dimensions par tâche,
+ce qui augmente la charge de saisie et peut compromettre l'adoption du système.
+
+*Cette formulation constitue un modèle conventionnel d'évaluation multidimensionnelle,
+sans prétendre établir un ordre d'exécution absolu*
+
+## A3. 🗓️ Planification et exécution
+
+### A3a. Time blocking et chunking
+
+Réserver des plages calendaires adaptées à la durée estimée,
+aux dépendances et à la disponibilité.
+Décomposer les travaux volumineux en unités exécutables,
+sans empiéter systématiquement sur les autres créneaux.
+
+### A3b. 🍅 Pomodoro
+
+Alterner, à titre de cadence indicative,
+**25 minutes de concentration** et **5 minutes de pause** ;
+prévoir une pause plus longue après quatre cycles.
+Ajuster la cadence aux contraintes de la tâche.
+
+### A3c. OHIO : *Only Handle It Once*
+
+Limiter les reprises inutiles et l'accumulation de microtâches.
+Lorsqu'un élément est examiné, décider si possible de son traitementn.
+
+---
+
+La flexibilité est votre atout pour vous adapter aux impondérables.
+Être flexible signifie savoir réévaluer les priorités en fonction des circonstances et ajuster votre plan d’action.
+
+## Références et provenance
+
+- Sean McBride, *RICE: Simple prioritization for product managers*, Intercom (2018) : https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers
+- Stephen R. Covey, *The 7 Habits of Highly Effective People* (1989) : formalisation populaire de la matrice urgence/importance.
+- Brian Tracy, *Eat That Frog!* (2001) : approche « Mangez la grenouille ».
