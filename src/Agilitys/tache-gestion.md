@@ -129,7 +129,7 @@ au détriment d'une tâche personnelle essentielle.
 Pour obtenir un indice de gain normalisé entre 1 et 4 ; 1 représente la meilleure catégorie,
 les trois variables Reach, Intensité et Confidence sont chacune bornées sur cette même échelle.
 Leur agrégation par moyenne géométrique permet de conserver ces bornes :
-$$G = sqrt[3]{Reach * Impact * Confidence}$$
+$$G = \sqrt[3]{Reach * Impact * Confidence}$$
 Cette normalisation garantit une évaluation homogène et monotone du gain attendu, facilitant la comparaison des tâches. 
 Elle conserve la monotonie avec le RICE.
 
@@ -156,7 +156,7 @@ précédemment appliquée au gain attendu,
 peut également être étendue au score RICE 
 par l'intégration de l'effort inversé et borner entre 1 a 4.
 
-$$RICE' = sqrt[4]{Reach * Impact * Confidence * Effort}$$
+$$RICE' = \sqrt[4]{Reach * Impact * Confidence * Effort}$$
 
 ```mermaid
 quadrantChart
@@ -202,8 +202,8 @@ pas des mesures scientifiquement démontrées.
 Maintenant que les différentes dimensions d'évaluation sont formalisées,
 leur agrégation permet de construire un **indice composite** d'importance.
 
-<!-- $$Importance = sqrt[7]{Reach * Impact * Confidence * Effort * Urgent * Kanban * MoSCoW}$$ -->
-$$Importance = sqrt[4]{PICK * Eisenhower * Kanban * MoSCoW}$$
+<!-- $$Importance = \sqrt[7]{Reach * Impact * Confidence * Effort * Urgent * Kanban * MoSCoW}$$ -->
+$$Importance = \sqrt[4]{PICK * Eisenhower * Kanban * MoSCoW}$$
 
 ℹ️ PICK et Eisenhower peuvent intégrer plusieurs fois les mêmes variables. 
 L'égalité de pondération entre les quatre méthodes ne signifie pas une égalité de pondération entre les critères élémentaires.
