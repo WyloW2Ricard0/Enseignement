@@ -6,7 +6,7 @@ image: ""
 
 # Content pour faciliter la recherche
 title: "Modèle intégré d'évaluation et de planification des tâches"
-intro: "Formalisation multidimensionnelle du gain attendu, de l'efficience, de l'essentialité et de l'urgence, puis planification sous contrainte de capacité."
+intro: "Formalisation multidimensionnelle du Criticité attendu, de l'efficience, de l'essentialité et de l'urgence, puis planification sous contrainte de capacité."
 type: reflexion
 topics:
   - productivité
@@ -69,9 +69,9 @@ Plus une tâche vous permet d’avancer rapidement vers vos objectifs, plus elle
 
 La sélection quotidienne nécessite alors une caractérisation préalable des tâches selon des critères distincts.
 
-### A2a. PICK : gain et effort
+### A2a. PICK : Criticité et effort
 
-"Toute action entraine une réaction" ; on s'attend à ce que cette reaction soit un gain potentiel
+"Toute action entraine une réaction" ; on s'attend à ce que cette reaction soit un Criticité potentiel
 - on ne fait pas d'action qui nou desserve -
 On peut y definire une échelle de 1 a 4.
 
@@ -80,12 +80,12 @@ l'efficience renseigne sur la capacité d'une tâche à contribuer aux objectifs
 sans compromettre les autres possibilités d'action.
 Il est donc necessaire d'ajouter la dimension de l'effort pour pouvoir les sélectionner.
 
-En représentant les idées en fonction de leur gain et de leur effort, 
+En représentant les idées en fonction de leur Criticité et de leur effort, 
 le graphique PICK précise clairement : 
 ```mermaid
 quadrantChart
     x-axis "Effort fort" --> "Effort faible"
-    y-axis "Gain faible" --> "Gain fort"
+    y-axis "Criticité faible" --> "Criticité fort"
     quadrant-1 "2. Implement :
         faire maintenant"
     quadrant-2 "1. Challenge : 
@@ -96,11 +96,11 @@ quadrantChart
         idées a prendre en compte"
 ```
 
-### A2b. ⚖️ RICE : gain attendu et efficience
+### A2b. ⚖️ RICE : Criticité attendu et efficience
 
 PICK identifie les deux dimensions à comparer, mais ne précise pas leur calcul. 
 RICE en propose une formalisation quantitative, 
-fondée sur l'estimation du gain attendu et sa pondération par l'effort.
+fondée sur l'estimation du Criticité attendu et sa pondération par l'effort.
 
 $$RICE = Reach * Intensité * Confidence / Effort$$
 - Reach (portée) : Étendue des éléments concernés par le résultat de la tâche.
@@ -112,28 +112,28 @@ $$RICE = Reach * Intensité * Confidence / Effort$$
 Par exemple, Reach ne doit pas favoriser systématiquement concernant 100 personnes
 au détriment d'une tâche personnelle essentielle.
 
-> Démonstration du Gain :
+> Démonstration du Criticité :
 > 
-> Le gain total est la somme des bénéfices individuels ;$G=\sum_{i=1}^{n}g_i$
+> Le Criticité total est la somme des bénéfices individuels ;$G=\sum_{i=1}^{n}g_i$
 >
 > Si éléments sont concernés (R) bénéficie de la même intensité moyenne (I) ; $G=R*I$
 >
-> Le gain potentiel n'est pas nécessairement réalisé ; $E[G]=P(succes)*G(succes)+P(echec)×G(echec)$
+> Le Criticité potentiel n'est pas nécessairement réalisé ; $E[G]=P(succes)*G(succes)+P(echec)×G(echec)$
 >
 > En supposant que : 
 > - La probabilité de succès est C.
-> - Un échec ne produit aucun gain (ni aucune perte).
+> - Un échec ne produit aucun Criticité (ni aucune perte).
 > Alors : $E[G]=R×I×C$
 > 
 > Ainsi RICE est bien l'efficience de la tache ; $$
 
-Pour obtenir un indice de gain normalisé entre 1 et 4 ; 1 représente la meilleure catégorie,
+Pour obtenir un indice de Criticité normalisé entre 1 et 4 ; 1 représente la meilleure catégorie,
 les trois variables Reach, Intensité et Confidence sont chacune bornées sur cette même échelle.
 Leur agrégation par moyenne géométrique permet de conserver ces bornes :
 
 $$G = \sqrt[3]{Reach * Impact * Confidence}$$
 
-Cette normalisation garantit une évaluation homogène et monotone du gain attendu, facilitant la comparaison des tâches. 
+Cette normalisation garantit une évaluation homogène et monotone du Criticité attendu, facilitant la comparaison des tâches. 
 Elle conserve la monotonie avec le RICE.
 
 ### A2c. ⏱️ Eisenhower : efficience et urgence
@@ -175,8 +175,8 @@ quadrantChart
 > - Meilleur cas $RICE_b=1$
 > - Pire cas $RICE_b=4$;
 >
-> Or, dans notre notation, $Gain_b\times Effort_b\in [1,4]^2$ ;
-> - Gain_b : indice de gain inversé, où 1 = gain maximal et 4 = gain minimal.
+> Or, dans notre notation, $Criticité_b\times Effort_b\in [1,4]^2$ ;
+> - Criticité_b : indice de Criticité inversé, où 1 = Criticité maximal et 4 = Criticité minimal.
 > - Effort_b : indice d'effort inversé, où 1 = effort maximal et 4 = effort minimal.
 > 
 > Pour calculer un indice où une valeur élevée représente systématiquement une situation défavorable, il faut réorienter l'effort.
@@ -193,10 +193,10 @@ quadrantChart
 > 
 > On obtient :
 >
-> $$RICE_b=2*\sqrt{Gain_b / Effort_b}$$
+> $$RICE_b=2*\sqrt{Criticité_b / Effort_b}$$
 > 
 > Calculle du $RICE_b$
-> |Gain\Effort|1. Critique ⚫|2. Majeur 🔴|3. Mineur 🟡|4. Insuffisant 🟢|
+> |Criticité\Effort|1. Critique ⚫|2. Majeur 🔴|3. Mineur 🟡|4. Insuffisant 🟢|
 > |-|-:|-:|-:|-:|
 > |1. Critique ⚫   |2.0 🔴|1.4 ⚫|1.1 ⚫|1.0 ⚫|
 > |2. Majeur 🔴     |2.8 🔴|2.0 🔴|1.6 ⚫|1.4 ⚫|
