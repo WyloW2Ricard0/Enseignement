@@ -19,6 +19,7 @@ featuredLinks:
   - ofi: 
 changelog:
   - 2026-12-27 : Création du fichier d'un projet 2025
+  - 2026-12-30 : justifier de prendre PICK dans Eisenhower et non RICE
 ---
 # 🧭 A. Modèle intégré de priorisation
 
@@ -85,14 +86,14 @@ le graphique PICK précise clairement :
 quadrantChart
     x-axis "Effort fort" --> "Effort faible"
     y-axis "Gain faible" --> "Gain fort"
-    quadrant-1 "2. Implement : 
-    faire maintenant"
+    quadrant-1 "2. Implement :
+        faire maintenant"
     quadrant-2 "1. Challenge : 
-    difficiles mais le vaut bien"
+        difficiles mais le vaut bien"
     quadrant-3 "4. Réexaminer :
-    ne valent pas l’effort requis" 
+        ne valent pas l’effort requis" 
     quadrant-4 "3. Possible :
-    idées a prendre en compte"
+        idées a prendre en compte"
 ```
 
 ### A2b. ⚖️ RICE : gain attendu et efficience
@@ -129,7 +130,9 @@ au détriment d'une tâche personnelle essentielle.
 Pour obtenir un indice de gain normalisé entre 1 et 4 ; 1 représente la meilleure catégorie,
 les trois variables Reach, Intensité et Confidence sont chacune bornées sur cette même échelle.
 Leur agrégation par moyenne géométrique permet de conserver ces bornes :
+
 $$G = \sqrt[3]{Reach * Impact * Confidence}$$
+
 Cette normalisation garantit une évaluation homogène et monotone du gain attendu, facilitant la comparaison des tâches. 
 Elle conserve la monotonie avec le RICE.
 
@@ -140,7 +143,8 @@ Le score RICE permet de quantifier l'efficience d'une tâche, mais ne tient pas 
 On definit une tâche est urgente quand celle-ci doit être traitée le plus **rapidement** possible,
 tout report de la tâche entraîne une conséquence négative.
 
-Pour définir le degré d'urgence, quatre niveaux sont établis à partir du délai résiduel,
+Pour définir le degré d'urgence, quatre niveaux sont établis.
+Sans durée estimée d'exécution car il est pris en compte dans l'effort,
 calculé en soustrayant la durée estimée d'exécution du temps restant avant l'échéance.
 1. Critique : cette semaine (J<5)
 2. Majeur : dans quelques semaines (5<=J<30)
@@ -151,22 +155,59 @@ calculé en soustrayant la durée estimée d'exécution du temps restant avant l
 remotera tout en haut.
 Pour une tache sans echeance, releve de la classe 4
 
-La méthode de normalisation bornée, 
-précédemment appliquée au gain attendu, 
-peut également être étendue au score RICE 
-par l'intégration de l'effort inversé et borner entre 1 a 4.
-
-$$RICE' = \sqrt[4]{Reach * Impact * Confidence * Effort}$$
+On peut ainsi ce placer facilement sur la matrice *Eisenhower*.
 
 ```mermaid
 quadrantChart
     x-axis "Urgent fort" --> "Urgent faible"
-    y-axis "RICE' faible" --> "RICE' fort"
+    y-axis "PICK faible" --> "PICK fort"
     quadrant-1 "2. Planifier"
     quadrant-2 "1. Immédiat"
     quadrant-3 "3. Déléguer"
     quadrant-4 "4. Réévaluer"
 ```
+
+> Choix de PICK et non RICE dans la matrice :
+>
+> Pour comparer RICE a PICK on a besoin de normaliser et boner RICE nommé RICE_b,
+> tout en respectant
+> - borner entre 1 et 4 , où 1 = efficience maximal et 4 = efficience minimal.
+> - Meilleur cas $RICE_b=1$
+> - Pire cas $RICE_b=4$;
+>
+> Or, dans notre notation, $Gain_b\times Effort_b\in [1,4]^2$ ;
+> - Gain_b : indice de gain inversé, où 1 = gain maximal et 4 = gain minimal.
+> - Effort_b : indice d'effort inversé, où 1 = effort maximal et 4 = effort minimal.
+> 
+> Pour calculer un indice où une valeur élevée représente systématiquement une situation défavorable, il faut réorienter l'effort.
+> On recherche une transformation $f(Effort_b)$ ; $h(1)=4$ & $h(4)=1$
+> Une transformation possible est l'inversion multiplicative ; $Effort_i=4/Effort_b$
+> Elle respecte les deux bornes et inverse le sens de variation.
+>
+> La moyenne géométrique constitue une solution possible ; $M_g(a,b)=\sqrt{ab}$
+> Elle présente trois propriétés :
+> - Bornage : si $a\times b\in [1,4]^2$, alors $M_g(a,b)\in [1,4]$.
+> - Monotonie : l'indice augmente lorsque l'une des variables augmente.
+> - Symétrie : les deux variables ont la même influence multiplicative relative
+> - Coherence : la formule ce raproche du RICE.
+> 
+> On obtient :
+>
+> $$RICE_b=2*\sqrt{Gain_b / Effort_b}$$
+> 
+> Calculle du $RICE_b$
+> |Gain\Effort|1. Critique ⚫|2. Majeur 🔴|3. Mineur 🟡|4. Insuffisant 🟢|
+> |-|-:|-:|-:|-:|
+> |1. Critique ⚫   |2.0 🔴|1.4 ⚫|1.1 ⚫|1.0 ⚫|
+> |2. Majeur 🔴     |2.8 🔴|2.0 🔴|1.6 ⚫|1.4 ⚫|
+> |3. Mineur 🟡     |3.4 🟡|2.5 🔴|2.0 🔴|1.7 ⚫|
+> |4. Insuffisant 🟢|4.0 🟢|2.8 🔴|2.3 🔴|2.0 🔴|
+>
+> On observe :
+> - $RICE_b$ peut favoriser les tâches faciles ce qui va au contraire de [Mangez la grenouille 🐸](#a1c-mangez-la-grenouille) mais il ne faut pas non plus accumuler trop de tache facile ([OHIO](#a3c-ohio-only-handle-it-once)).
+> - $RICE_b$ recouvre à 87% des 2 haute catégories, il vas donc sur évaluer l'importance des taches.
+>
+> **PICK est donc privilerger pour sa repartition uniforme.**
 
 ### A2d. 📋 Kanban : état d'exécution
 
@@ -203,7 +244,7 @@ Maintenant que les différentes dimensions d'évaluation sont formalisées,
 leur agrégation permet de construire un **indice composite** d'importance.
 
 <!-- $$Importance = \sqrt[7]{Reach * Impact * Confidence * Effort * Urgent * Kanban * MoSCoW}$$ -->
-$$Importance = \sqrt[4]{PICK * Eisenhower * Kanban * MoSCoW}$$
+$$Importance = \sqrt[3]{Eisenhower * Kanban * MoSCoW}$$
 
 ℹ️ PICK et Eisenhower peuvent intégrer plusieurs fois les mêmes variables. 
 L'égalité de pondération entre les quatre méthodes ne signifie pas une égalité de pondération entre les critères élémentaires.
@@ -212,7 +253,7 @@ L'égalité de pondération entre les quatre méthodes ne signifie pas une égal
 confrontant les scores calculés à des résultats observables indépendants.
 
 ❌ Cette approche présente toutefois une contrainte opérationnelle :
-elle nécessite de renseigner au 4 a 7 dimensions par tâche,
+elle nécessite de renseigner au 3 a 7 dimensions par tâche,
 ce qui augmente la charge de saisie et peut compromettre l'adoption du système.
 
 *Cette formulation constitue un modèle conventionnel d'évaluation multidimensionnelle,
