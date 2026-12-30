@@ -246,9 +246,6 @@ leur agrégation permet de construire un **indice composite** d'importance.
 <!-- $$Importance = \sqrt[7]{Reach * Impact * Confidence * Effort * Urgent * Kanban * MoSCoW}$$ -->
 $$Importance = \sqrt[3]{Eisenhower * Kanban * MoSCoW}$$
 
-ℹ️ PICK et Eisenhower peuvent intégrer plusieurs fois les mêmes variables. 
-L'égalité de pondération entre les quatre méthodes ne signifie pas une égalité de pondération entre les critères élémentaires.
-
 ⚠️ Elle nécessite encore une validation empirique
 confrontant les scores calculés à des résultats observables indépendants.
 
