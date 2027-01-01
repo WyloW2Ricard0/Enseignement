@@ -20,6 +20,7 @@ featuredLinks:
 changelog:
   - 2026-12-27 : Création du fichier d'un projet 2025
   - 2026-12-30 : justifier de prendre PICK dans Eisenhower et non RICE
+  - 2027-01-01 : Definition de la volumétrie d'une tache
 ---
 # 🧭 A. Modèle intégré de priorisation
 
@@ -51,9 +52,21 @@ contrairement au principe de Pareto.
 
 Les 5 taches peuve etre trop longue a réaliser dans la journé,
 adapter la sélection à la capacité réelle de la journée :
-- **1** tâche volumineuse ;
-- **3** tâches intermédiaires ;
-- **5** tâches courtes.
+- **1** tâche volumineuse (2.5 heur),
+- **3** tâches intermédiaires (50 min),
+- **5** tâches courtes (30 min).
+
+> Démonstration du volume :
+>
+> Ces 9 taches doivent être executer dans une journée de 8h ; $Duree_j$
+>
+> Comme une tache court peut etre plus importante q'une tache volumineuse,
+> on pose que le temps est reparti uniformement ; $Duree_v=2.67h$
+>
+> Donc par quantité :
+> - tâche volumineuse $~2.67h$
+> - tâche intermédiaires $~0.89h=53'$
+> - tâche courtes $~0.53h=32'$
 
 ⚠️ Il s'agit d'un **gabarit ajustable**.
 
@@ -63,6 +76,10 @@ Commencer, lorsque le contexte le permet, par une tâche difficile ou importante
 tout ce qui suit semble plus facile.
 
 ## A2. 📐 Évaluation multidimensionnelle
+
+Une bonne organisation ne consiste pas à exécuter le plus grand nombre de tâches, 
+mais à réaliser les engagements pertinents dans les délais, 
+avec les ressources disponibles et un résultat vérifiable.
 
 Une tâche est **importante** lorsque quand celle-ci contribue à la réalisation de vos objectifs à court, moyen ou long terme. 
 Plus une tâche vous permet d’avancer rapidement vers vos objectifs, plus elle est importante.
@@ -81,19 +98,23 @@ sans compromettre les autres possibilités d'action.
 Il est donc necessaire d'ajouter la dimension de l'effort pour pouvoir les sélectionner.
 
 En représentant les idées en fonction de leur Criticité et de leur effort, 
-le graphique PICK précise clairement : 
+le graphique PICK précise clairement :
+
+
+Les tâches sont réparties en quatre catégories :
+1. **Challenge** (gain élevé, effort élevé) : difficiles mais le vaut bien .
+2. **Implement** (gain élevé, effort faible) : opportunité rapidement exploitable, faire maintenant.
+3. **Possible** (gain faible, effort faible) : amélioration secondaire, idées a prendre en compte.
+4. **Réexaminer** (gain faible, effort élevé) :  ne valent pas l’effort requis, action non pertinente.
+
 ```mermaid
 quadrantChart
     x-axis "Effort fort" --> "Effort faible"
     y-axis "Criticité faible" --> "Criticité fort"
-    quadrant-1 "2. Implement :
-        faire maintenant"
-    quadrant-2 "1. Challenge : 
-        difficiles mais le vaut bien"
-    quadrant-3 "4. Réexaminer :
-        ne valent pas l’effort requis" 
-    quadrant-4 "3. Possible :
-        idées a prendre en compte"
+    quadrant-1 "2. Implement"
+    quadrant-2 "1. Challenge"
+    quadrant-3 "4. Réexaminer" 
+    quadrant-4 "3. Possible"
 ```
 
 ### A2b. ⚖️ RICE : Criticité attendu et efficience
@@ -154,6 +175,7 @@ calculé en soustrayant la durée estimée d'exécution du temps restant avant l
 ℹ️ Une échéance dépassée donne `J < 0`, relève de la classe 1,
 remotera tout en haut.
 Pour une tache sans echeance, releve de la classe 4
+*Ils ne constituent pas des mesures universelles de l'urgence.*
 
 On peut ainsi ce placer facilement sur la matrice *Eisenhower*.
 
@@ -222,21 +244,27 @@ en distinguant les différentes étapes du cycle de vie d’une tâche :
 5. **Fait** : les critères de réalisation sont satisfaits.
 6. **Abandonné** : l'exécution a été explicitement interrompue ou annulée.
 
+Cette classification évite notamment de considérer une tâche comme achevée
+alors que son résultat n'a pas encore été vérifié.
+
 ⚠️ Les états **Fait** et **Abandonné** conservent la traçabilité des décisions ;
 On reste avec un max a 4.
 
  ### A2e. 🏗️ MoSCoW : ordonnancement des exigences du projet
 
-MoSCoW permet une **hiérarchie d'engagements**** d'un projet
+MoSCoW permet une **hiérarchie d'engagements** d'un projet
 selon leur criticité fonctionnelle et leur contribution au périmètre de livraison.
 
-1. **Must have** : exigences indispensables à la validité du livrable.
-2. **Should have** : exigences importantes, mais différables sans compromettre la viabilité du projet.
-3. **Could have** : améliorations facultatives, intégrables selon les ressources disponibles.
-4. **Won't have** : exigences explicitement exclues du périmètre de livraison considéré.
+1. **Must have** : indispensables à la réalisation.
+2. **Should have** : irréalisable sans les exigences precedant.
+3. **Could have** : importantes, mais différables.
+4. **Won't have** : facultative, selon les ressources disponibles.
 
-ℹ️ Ces scores constituent des conventions de modélisation, 
-pas des mesures scientifiquement démontrées.
+✅ MoSCoW, détermine si une tâche est indispensable.
+Cette classification évite de consacrer des ressources à des améliorations irréalisable ou facultatives.
+
+⚠️ Une tâche *Won't have* ne doit pas être automatiquement planifiée.
+Son exclusion doit être conservée pour assurer la traçabilité.
 
 ### A2f. 📊 Indice d'importance
 
